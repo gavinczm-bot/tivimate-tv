@@ -28,6 +28,108 @@ AU = {x: ("i.mjh.nz", "c.mjh.nz") for x in (
     "mjh-abc-me", "mjh-abc-news", "mjh-sbs-sbst", "mjh-sbs-2syd",
     "mjh-sbs-3syd", "mjh-sbs-5nsw", "mjh-sbs-4syd", "mjh-7bravo-fast",
 )}
+# Reviewed FAST entries from Seven, 10/Pluto and SBS public free lineups.
+AU_FAST = {x: ("i.mjh.nz", "c.mjh.nz") for x in (
+    "mjh-bordersecurityaustralia-fast",
+    "mjh-racing-fast",
+    "mjh-ausbiz-fast",
+    "mjh-hardcorepawn-fast",
+    "mjh-racingwa-fast",
+    "mjh-allsaints-fast",
+    "mjh-mythbusters-fast",
+    "mjh-travelaustralia-fast",
+    "mjh-aircrashinvestigations-fast",
+    "mjh-betterhomesandgardens-fast",
+    "mjh-cas33-fast",
+    "mjh-csicrimesceneinvestigation-fast",
+    "mjh-mightymachines-fast",
+    "mjh-cas21-fast",
+    "mjh-onthecase-fast",
+    "mjh-cas24-fast",
+    "mjh-thechristmascollection-fast",
+    "mjh-cas26-fast",
+    "mjh-sonsanddaughters-fast",
+    "mjh-waterrats-fast",
+    "mjh-cas32-fast",
+    "mjh-wtn-fast",
+    "mjh-winnersnlosers-fast",
+    "mjh-surveillancecentral-fast",
+    "mjh-outbacktruckers-fast",
+    "mjh-anglersparadise-fast",
+    "mjh-truckinghell-fast",
+    "mjh-judgejudy-fast",
+    "mjh-all-starcinema-fast",
+    "mjh-bluelight-fast",
+    "mjh-medicalnrescue-fast",
+    "mjh-blueheelers-fast",
+    "mjh-kitchennightmares-fast",
+    "mjh-acountrypractice-fast",
+    "mjh-truecrimefiles-fast",
+    "mjh-art-fast",
+    "mjh-heki-fast",
+    "mjh-belowdeckvault-fast",
+    "mjh-etc-fast",
+    "mjh-therealhousewivesvault-fast",
+    "mjh-botchedvault-fast",
+    "mjh-ncis-fast",
+    "mjh-cas39-fast",
+    "mjh-aussietreasurehunters-fast",
+    "mjh-cas41-fast",
+    "mjh-10-christmasmovies",
+    "mjh-10-masterchef",
+    "mjh-10-historyandwarfare",
+    "mjh-10-true-stories",
+    "mjh-10-sitcomcentral",
+    "mjh-10-grahamnorton",
+    "mjh-10-eightoutof10cats",
+    "mjh-10-mtvridiculousness",
+    "mjh-10-haveyoubeenpayingattention",
+    "mjh-10-cheapseats",
+    "mjh-10-thankgodyourehere",
+    "mjh-10-adultanimation",
+    "mjh-10-becker",
+    "mjh-10-aussiedramapopup",
+    "mjh-10-rookieblue",
+    "mjh-10-heartland",
+    "mjh-10-prisoner-cell-block-h",
+    "mjh-10-diagnosismurder",
+    "mjh-10-dallascheerleaders",
+    "mjh-10-nexttopmodel",
+    "mjh-10-projectrunway",
+    "mjh-10-world-of-survivor",
+    "mjh-10-mtv-the-shores",
+    "mjh-10-embarrassing-bodies",
+    "mjh-10-highwaythruhell",
+    "mjh-10-cops",
+    "mjh-10-medical-emergency",
+    "mjh-10-deadlywomen",
+    "mjh-10-crime-time",
+    "mjh-10-crime-hunters",
+    "mjh-10-forty-eight-hours",
+    "mjh-10-haunt-tv",
+    "mjh-10-jamieoliverchristmas",
+    "mjh-10-jamieoliver",
+    "mjh-10-anthonybourdain",
+    "mjh-10-wildest",
+    "mjh-10-shockwave",
+    "mjh-10-seasonalmovies",
+    "mjh-10-moviesphere",
+    "mjh-10-nick-jr",
+    "mjh-10-spongebobsquarepants",
+    "mjh-10-nicktoons",
+    "mjh-10-nicktoons-90s",
+    "mjh-10-nickteen",
+    "mjh-10-geckotv",
+    "mjh-10-youtv",
+    "mjh-sbs-sb04",
+    "mjh-sbs-france24",
+    "mjh-sbs-euronews",
+    "mjh-sbs-sb02",
+    "mjh-sbs-sb03",
+    "mjh-sbs-sysdata_s_p_a_fifa_6",
+    "mjh-sbs-sb01",
+)}
+AU.update(AU_FAST)
 CN = {
     "CCTVPlus1.cn": ("cctvplus.com",), "CCTVPlus2.cn": ("cctvplus.com",),
     "GuangzhouTV.cn": ("gztv.com",), "GuizhouTV.cn": ("gzstv.com",),
@@ -44,9 +146,42 @@ CN = {
     "XizangTVTibetan.cn": ("vtibet.cn",), "YichangSanxiaGeneralChannel.cn": ("ycrmt.cn",),
     "YichangSanxiaTravelLifeChannel.cn": ("ycrmt.cn",),
 }
+CN.update({
+    'BaichengTV.cn': ('jlntv.cn',),
+    'ChifengComprehensiveNewsChanel.cn': ('nmtv.cn',),
+    'ChinaWeatherChannel.cn': ('weathertv.cn',),
+    'ChuxiongNewsChannel.cn': ('yntv.net',),
+    'ChuzhouNewsChannel.cn': ('cztv.cc',),
+    'ChuzhouPublicChannel.cn': ('cztv.cc',),
+    'ChuzhouScienceEducationChannel.cn': ('cztv.cc',),
+    'GuangdongSatelliteTV.cn': ('wcetv.com',),
+    'HarbinComprehensiveNewsChannel.cn': ('bingchengxinwen.cn',),
+    'HarbinMovieChannel.cn': ('bingchengxinwen.cn',),
+    'HebiNewsChannel.cn': ('hebitv.com',),
+    'LanzhouComprehensiveNewsChannel.cn': ('lzr.com.cn',),
+    'LanzhouCultureTourismChannel.cn': ('lzr.com.cn',),
+    'PingxiangTVNewsChannel.cn': ('pxitv.com',),
+    'QTV2.cn': ('qtv.com.cn',),
+    'QTV5.cn': ('qtv.com.cn',),
+    'ShandongTVAgriculturalScienceChannel.cn': ('iqilu.com',),
+    'ShandongTVChildrensChannel.cn': ('iqilu.com',),
+    'ShandongTVLifeChannel.cn': ('iqilu.com',),
+    'ShandongTVQiluChannel.cn': ('iqilu.com',),
+    'ShandongTVSportsChannel.cn': ('iqilu.com',),
+    'ShandongTVVarietyChannel.cn': ('iqilu.com',),
+    'SichuanTVWomenandChildrenChannel.cn': ('sctv.com',),
+    'SipingTV.cn': ('jlntv.cn',),
+    'TonghuaTV.cn': ('jilintv.cn',),
+    'XianBusinessInformationChannel.cn': ('xiancity.cn',),
+    'XianSilkRoadChannel.cn': ('xiancity.cn',),
+    'XizangTVChinese.cn': ('zzxwcm.cn',),
+    'YanbianCineseComprehensiveChannel.cn': ('iybtv.cn',),
+})
 HK = {f"RTHKTV{i}.hk": (f"rthktv{i}-live.akamaized.net",) for i in range(31,37)}
 HK.update({"HOYTV.hk": ("hoytv-live-stream.hoy.tv",), "HOYInfotainment.hk": ("hoytv-live-stream.hoy.tv",),
            "HongKongInternationalBusinessChannel.hk": ("hoytv-live-stream.hoy.tv",)})
+# Free Samsung Australia channel; not necessarily Chinese-language.
+HK["PetClubTV.hk"] = ("petclub-samsungaus.amagi.tv",)
 TW = {
     "DaAi1.tw": ("pulltv1.wanfudaluye.com",), "DaAi2.tw": ("pulltv2.wanfudaluye.com",),
     "GoodTV.tw": ("live.streamingfast.net",), "Good2.tw": ("live.streamingfast.net",),
@@ -54,6 +189,12 @@ TW = {
     "IndigenousTV.tw": ("streamipcf.akamaized.net",),
     "DaliTV.tw": ("dalitv.com.tw",),
 }
+TW.update({
+    "CGNTVChinese.tw": ("d3e05csss9c272.cloudfront.net",),
+    "HakkaTV.tw": ("h5cul1yar48um3t.wcetv.com",),
+    "TTVNews.tw": ("live.wcetv.com",),
+    "WXTV.tw": ("mobile.ccdntech.com",),
+})
 ALLOW = {"au": AU, "cn": CN, "hk": HK, "tw": TW}
 ALIASES = {"TaiwanIndigenousTV.tw": "IndigenousTV.tw"}
 MAX_PLAYLIST = 5_000_000
@@ -97,7 +238,7 @@ def select(region, raw):
         if key in seen: continue
         seen.add(key)
         meta = re.sub(r'\s+group-title="[^"]*"', "", meta).rstrip()
-        group = SOURCES[region][0]
+        group = "01b Australia - FAST" if region == "au" and cid in AU_FAST else SOURCES[region][0]
         yield {"region": region, "id": cid, "name": name, "url": url,
                "entry": f'{meta} group-title="{group}",{name}\n{url}',
                "geo_note": "Geo-blocked" in name}
@@ -145,6 +286,7 @@ def main():
             count = sum(1 for _ in parse(raw))
             selected = list(select(region, raw))
             if not selected: raise ValueError("No allowlisted channels; refusing to overwrite previous playlist")
+            selected.sort(key=lambda ch: region == "au" and ch["id"] in AU_FAST)
             channels.extend(selected)
             report["sources"][region] = {"url": url, "http": code, "upstream_entries": count, "selected": len(selected)}
         except Exception as e:
