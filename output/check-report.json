@@ -1,0 +1,494 @@
+{
+  "checked_at_utc": "2026-12-26T11:03:37.709789+00:00",
+  "sources": {
+    "au": {
+      "url": "https://i.mjh.nz/au/Melbourne/raw-tv.m3u8",
+      "http": 200,
+      "upstream_entries": 170,
+      "selected": 20
+    },
+    "cn": {
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "http": 200,
+      "upstream_entries": 164,
+      "selected": 20
+    },
+    "hk": {
+      "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
+      "http": 200,
+      "upstream_entries": 25,
+      "selected": 8
+    },
+    "tw": {
+      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
+      "http": 200,
+      "upstream_entries": 39,
+      "selected": 6
+    }
+  },
+  "channels": [
+    {
+      "region": "au",
+      "id": "mjh-seven-mel",
+      "name": "Seven",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-0f0c1620782fe029e.bln1.yospace.com"
+    },
+    {
+      "region": "au",
+      "id": "mjh-7two-mel",
+      "name": "7two",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-0bdddd910eb8c4831.bln1.yospace.com"
+    },
+    {
+      "region": "au",
+      "id": "mjh-7mate-mel",
+      "name": "7mate",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-0599faa06c2137e08.bln1.yospace.com"
+    },
+    {
+      "region": "au",
+      "id": "mjh-7flix-mel",
+      "name": "7flix",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-0f11fc9bb7e4d05ac.bln1.yospace.com"
+    },
+    {
+      "region": "au",
+      "id": "mjh-abc-vic",
+      "name": "ABC TV",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "abc-iview-mediapackagestreams-1.akamaized.net"
+    },
+    {
+      "region": "au",
+      "id": "mjh-10-vic",
+      "name": "10",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "dai.google.com"
+    },
+    {
+      "region": "au",
+      "id": "mjh-10bold-vic",
+      "name": "10 Drama",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "dai.google.com"
+    },
+    {
+      "region": "au",
+      "id": "mjh-10peach-vic",
+      "name": "10 Comedy",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "dai.google.com"
+    },
+    {
+      "region": "au",
+      "id": "mjh-10shake-vic",
+      "name": "Nickelodeon",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "d25m2gzplgnf0.cloudfront.net"
+    },
+    {
+      "region": "au",
+      "id": "mjh-c31",
+      "name": "Channel 31",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "d1k6kax80wecy5.cloudfront.net"
+    },
+    {
+      "region": "au",
+      "id": "mjh-7bravo-fast",
+      "name": "7Bravo",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-015563dd2377bf8a9.bln1.yospace.com"
+    },
+    {
+      "region": "au",
+      "id": "mjh-sbs-sbst",
+      "name": "SBS",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "sbs-live-prod-01.akamaized.net"
+    },
+    {
+      "region": "au",
+      "id": "mjh-sbs-2syd",
+      "name": "SBS2",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "sbs-live-prod-01.akamaized.net"
+    },
+    {
+      "region": "au",
+      "id": "mjh-sbs-3syd",
+      "name": "SBS Food",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "sbs-live-prod-01.akamaized.net"
+    },
+    {
+      "region": "au",
+      "id": "mjh-sbs-5nsw",
+      "name": "NITV",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "sbs-live-prod-01.akamaized.net"
+    },
+    {
+      "region": "au",
+      "id": "mjh-sbs-4syd",
+      "name": "SBS World Movies",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "sbs-live-prod-01.akamaized.net"
+    },
+    {
+      "region": "au",
+      "id": "mjh-abc-kids",
+      "name": "ABC Kids",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "abc-iview-mediapackagestreams-2.akamaized.net"
+    },
+    {
+      "region": "au",
+      "id": "mjh-abc-tv-plus",
+      "name": "ABC Family",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "abc-iview-mediapackagestreams-2.akamaized.net"
+    },
+    {
+      "region": "au",
+      "id": "mjh-abc-me",
+      "name": "ABC Entertains",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "abc-iview-mediapackagestreams-1.akamaized.net"
+    },
+    {
+      "region": "au",
+      "id": "mjh-abc-news",
+      "name": "ABC NEWS",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "abc-iview-mediapackagestreams-2.akamaized.net"
+    },
+    {
+      "region": "cn",
+      "id": "CCTVPlus1.cn",
+      "name": "CCTV+ 1 (600p) [Not 24/7]",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "cd-live-stream.news.cctvplus.com"
+    },
+    {
+      "region": "cn",
+      "id": "CCTVPlus2.cn",
+      "name": "CCTV+ 2 (600p) [Not 24/7]",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "cd-live-stream.news.cctvplus.com"
+    },
+    {
+      "region": "cn",
+      "id": "GuangzhouTV.cn",
+      "name": "Guangzhou TV",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 503
+    },
+    {
+      "region": "cn",
+      "id": "GuizhouTV.cn",
+      "name": "Guizhou TV (2160p)",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "gc6b9g2jvpee.gzstv.com"
+    },
+    {
+      "region": "cn",
+      "id": "JiangxiChildrensChannel.cn",
+      "name": "Jiangxi Children's Channel",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "cn",
+      "id": "JiangxiCityChannel.cn",
+      "name": "Jiangxi City Channel",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "cn",
+      "id": "JiangxiEconomyLifeChannel.cn",
+      "name": "Jiangxi Economy & Life Channel",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "cn",
+      "id": "JiangxiMovieChannel.cn",
+      "name": "Jiangxi Movie Channel",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "cn",
+      "id": "JiangxiPublicAgricultureChannel.cn",
+      "name": "Jiangxi Public & Agriculture Channel",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "cn",
+      "id": "JilinCityChannel.cn",
+      "name": "Jilin City Channel",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 567
+    },
+    {
+      "region": "cn",
+      "id": "JilinLifestyleChannel.cn",
+      "name": "Jilin Lifestyle Channel",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 567
+    },
+    {
+      "region": "cn",
+      "id": "JilinMovieChannel.cn",
+      "name": "Jilin Movie Channel",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 567
+    },
+    {
+      "region": "cn",
+      "id": "JilinRuralChannel.cn",
+      "name": "Jilin Rural Channel",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 567
+    },
+    {
+      "region": "cn",
+      "id": "JingmenComprehensiveNewsChannel.cn",
+      "name": "Jingmen Comprehensive News Channel",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "cn",
+      "id": "NanchangNewsGeneralistChannel.cn",
+      "name": "Nanchang News & Generalist Channel",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "cn",
+      "id": "ShenzhenSatelliteTV.cn",
+      "name": "Shenzhen Satellite TV (2160p)",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "cn",
+      "id": "XizangTVTibetan.cn",
+      "name": "Xizang TV Tibetan",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "live.vtibet.cn"
+    },
+    {
+      "region": "cn",
+      "id": "YichangSanxiaGeneralChannel.cn",
+      "name": "Yichang Sanxia General Channel",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "liveplay.ycrmt.cn"
+    },
+    {
+      "region": "cn",
+      "id": "YichangSanxiaTravelLifeChannel.cn",
+      "name": "Yichang Sanxia Travel & Life Channel",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "liveplay.ycrmt.cn"
+    },
+    {
+      "region": "cn",
+      "id": "ZhejiangInternationalChannel.cn",
+      "name": "Zhejiang International Channel",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "ali-m-l.cztv.com"
+    },
+    {
+      "region": "hk",
+      "id": "HongKongInternationalBusinessChannel.hk",
+      "name": "Hong Kong International Business Channel (1080p) [Geo-blocked]",
+      "geo_note": true,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "hk",
+      "id": "HOYInfotainment.hk",
+      "name": "HOY Infotainment (1080p) [Geo-blocked]",
+      "geo_note": true,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "hk",
+      "id": "HOYTV.hk",
+      "name": "HOY TV (1080p) [Geo-blocked]",
+      "geo_note": true,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "hk",
+      "id": "RTHKTV31.hk",
+      "name": "RTHK TV 31 (1080p) [Geo-blocked]",
+      "geo_note": true,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "rthktv31-live.akamaized.net"
+    },
+    {
+      "region": "hk",
+      "id": "RTHKTV32.hk",
+      "name": "RTHK TV 32 (1080p) [Geo-blocked]",
+      "geo_note": true,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "hk",
+      "id": "RTHKTV33.hk",
+      "name": "RTHK TV 33 (1080p) [Geo-blocked]",
+      "geo_note": true,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "hk",
+      "id": "RTHKTV34.hk",
+      "name": "RTHK TV 34 (1080p) [Geo-blocked]",
+      "geo_note": true,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "hk",
+      "id": "RTHKTV35.hk",
+      "name": "RTHK TV 35 (1080p) [Geo-blocked]",
+      "geo_note": true,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "tw",
+      "id": "DaAi1.tw",
+      "name": "DaAi 1 (720p)",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "tw",
+      "id": "DaAi2.tw",
+      "name": "DaAi 2 (720p)",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 403
+    },
+    {
+      "region": "tw",
+      "id": "DaliTV.tw",
+      "name": "Dali TV (720p)",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "www.dalitv.com.tw"
+    },
+    {
+      "region": "tw",
+      "id": "Good2.tw",
+      "name": "Good 2 (720p)",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "live.streamingfast.net"
+    },
+    {
+      "region": "tw",
+      "id": "GoodTV.tw",
+      "name": "Good TV (Taiwan) (720p) [Not 24/7]",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "live.streamingfast.net"
+    },
+    {
+      "region": "tw",
+      "id": "IndigenousTV.tw",
+      "name": "Indigenous TV (720p)",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 403
+    }
+  ]
+}
