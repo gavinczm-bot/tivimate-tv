@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T11:03:37.709789+00:00",
+  "checked_at_utc": "2026-12-26T11:25:21.054334+00:00",
   "sources": {
     "au": {
       "url": "https://i.mjh.nz/au/Melbourne/raw-tv.m3u8",
@@ -34,7 +34,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0f0c1620782fe029e.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0e66522d3c506a571.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -43,7 +43,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0bdddd910eb8c4831.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0e1ec17e2702c6607.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -52,7 +52,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0599faa06c2137e08.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0432d43021437e233.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -61,7 +61,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0f11fc9bb7e4d05ac.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0f6f0305afa68c06e.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -104,9 +104,8 @@
       "id": "mjh-10shake-vic",
       "name": "Nickelodeon",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "d25m2gzplgnf0.cloudfront.net"
+      "status": "restricted_or_http_error",
+      "http": 403
     },
     {
       "region": "au",
@@ -124,52 +123,47 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-015563dd2377bf8a9.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-005c4452b5168adda.bln1.yospace.com"
     },
     {
       "region": "au",
       "id": "mjh-sbs-sbst",
       "name": "SBS",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "sbs-live-prod-01.akamaized.net"
+      "status": "restricted_or_http_error",
+      "http": 403
     },
     {
       "region": "au",
       "id": "mjh-sbs-2syd",
       "name": "SBS2",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "sbs-live-prod-01.akamaized.net"
+      "status": "restricted_or_http_error",
+      "http": 403
     },
     {
       "region": "au",
       "id": "mjh-sbs-3syd",
       "name": "SBS Food",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "sbs-live-prod-01.akamaized.net"
+      "status": "restricted_or_http_error",
+      "http": 403
     },
     {
       "region": "au",
       "id": "mjh-sbs-5nsw",
       "name": "NITV",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "sbs-live-prod-01.akamaized.net"
+      "status": "restricted_or_http_error",
+      "http": 403
     },
     {
       "region": "au",
       "id": "mjh-sbs-4syd",
       "name": "SBS World Movies",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "sbs-live-prod-01.akamaized.net"
+      "status": "restricted_or_http_error",
+      "http": 403
     },
     {
       "region": "au",
@@ -230,8 +224,9 @@
       "id": "GuangzhouTV.cn",
       "name": "Guangzhou TV",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 503
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "tencentplaybusiness.gztv.com"
     },
     {
       "region": "cn",
