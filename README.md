@@ -48,3 +48,9 @@ python3 merge.py
 - not_hls_manifest：响应并非有效 HLS manifest。
 - network_error：超时、DNS、TLS 等错误。
 - not_checked：跳过检查。
+
+## 扩容说明
+- 新增 `01b Australia - FAST`，保留原有本地电视频道的独立分组。采用现有 MJH 列表中的具名七台、10/Pluto 免费网络视频频道及 SBS 免费 FAST 项目；排除音频频道、9Now 登录频道及来源不明的 IPTV 中转。部分免费服务需要登录，不尝试绕过。
+- 扩大中国大陆省市电视台自有域名与公开服务白名单，台湾增加具名公开服务候选；香港补充 Pet Club TV（澳洲 Samsung 免费网络频道版本，不保证中文）。
+- 免费服务本身的公开说明不等于授权任何第三方播放器或地区；保留上游地理限制，不使用解锁服务。通过检测仅指 HLS manifest，不代表播放成功。
+- 官方 FAST 说明：https://support.7plus.com.au/hc/en-au/articles/360060642091-What-is-7plus 、https://helpdesk.tenplay.com.au/support/solutions/articles/16000165013-live-tv-with-pluto-tv 、https://help.sbs.com.au/hc/en-au/articles/9155349929615-What-is-a-FAST-channel-and-how-can-I-access-it-on-my-device
