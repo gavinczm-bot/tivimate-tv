@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-27T21:26:15.227390+00:00",
+  "checked_at_utc": "2026-12-29T01:04:51.955475+00:00",
   "sources": {
     "au": {
       "url": "https://i.mjh.nz/au/Melbourne/raw-tv.m3u8",
@@ -10,7 +10,7 @@
     "cn": {
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "http": 200,
-      "upstream_entries": 164,
+      "upstream_entries": 165,
       "selected": 49
     },
     "hk": {
@@ -34,7 +34,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0f095c414f3ae7ccf.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-08b6464a0a87a06d2.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -52,7 +52,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0986a8017095c7b30.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-09ce5342549d0a8c2.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -123,7 +123,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-005c4452b5168adda.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-015563dd2377bf8a9.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -208,7 +208,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0c45f3ad1b04878eb.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-029b0227c9c4586c2.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -234,7 +234,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-01bd010a928adf50a.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0b6e50a54aa7105f6.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -251,7 +251,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-065aef940f555b189.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-018cff339d4f81cfc.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -260,7 +260,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0ee1da4f26d3c4640.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0f2e439cf4c410529.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -269,7 +269,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-000fcf934d87bee87.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-006f3fd960adcc2ac.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -278,7 +278,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0cc0b714c830a9d44.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-06880f577e14f5de5.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -287,7 +287,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0fedd5f1246d452d5.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0404b5c8f204347af.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -296,7 +296,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-028b7e1b1dd977d63.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-09075962cb81ee5f8.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -305,7 +305,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-07319c00deb72115f.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-028b7e1b1dd977d63.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -323,7 +323,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0d154bb75a0b0a4d4.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-02f57056d1c7fb43b.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -332,7 +332,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-055631101c2d5ad22.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-06f8be6f5478f16ce.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -341,7 +341,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0057baad396907b06.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0ca6aa6377e904ee1.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -350,7 +350,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0d449cd541f42ffb1.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-018cff339d4f81cfc.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -359,7 +359,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-018fa53ecca3b4d4e.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0aec58b8be5115af6.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -386,7 +386,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-01de6aa122fa88cde.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0b97c139b26a4045f.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -395,7 +395,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-09950541733fa710b.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0132aeebf824cddf6.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -413,7 +413,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0f6fc455c3295916d.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0979437189fec6100.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -422,7 +422,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-08b2bdbaac7e92fee.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-01de8589878b4fedc.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -449,7 +449,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-08d94cdb28a26d849.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0ecf9b0d42785ccca.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -467,7 +467,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-008ec865a56f21864.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0a498aeae261830ec.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -485,7 +485,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0155ba3697541e035.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-01bd010a928adf50a.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -494,7 +494,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0ffea91d119efd8cc.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0a46058f8046b95f4.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -503,7 +503,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-01354b7a621bb1a82.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0e692611d6b31e1d2.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -512,7 +512,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0ad5fd76e8b2c99dd.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0b852cdb43d5fa305.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -521,7 +521,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-04f7babdbce4720fc.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0d0dd235496a1180e.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -530,7 +530,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-035d6daf0873982a4.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0651f7b5a0172ea40.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -539,7 +539,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0373eb2d3e1b42ee8.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0087cb27df2809caa.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -548,7 +548,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0a1e4ee8aa4594184.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0b73cf720820a4c50.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -557,7 +557,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0282b6080ccc756ff.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-03e6fd74219b58e5b.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -575,7 +575,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0b798cae4df8bb694.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0cd83fbf8dfa8b0c7.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -584,7 +584,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-05cc62aa083d5f135.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-089c1a32bcb88fe42.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -593,7 +593,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-02bc610d89caf4c1f.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-09db5b227cfe37084.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -602,12 +602,12 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0da50271239670dd8.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-01de8589878b4fedc.bln1.yospace.com"
     },
     {
       "region": "au",
-      "id": "mjh-10-jamieoliverchristmas",
-      "name": "Jamie Oliver Christmas",
+      "id": "mjh-10-dallascheerleaders",
+      "name": "Dallas Cowboy Cheerleaders: Making The Team",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
@@ -615,8 +615,8 @@
     },
     {
       "region": "au",
-      "id": "mjh-10-rookieblue",
-      "name": "rookie-blue",
+      "id": "mjh-10-jamieoliver",
+      "name": "Jamie Oliver",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
@@ -624,8 +624,8 @@
     },
     {
       "region": "au",
-      "id": "mjh-10-world-of-survivor",
-      "name": "World Of Survivor",
+      "id": "mjh-10-moviesphere",
+      "name": "Moviesphere",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
@@ -633,8 +633,8 @@
     },
     {
       "region": "au",
-      "id": "mjh-10-eightoutof10cats",
-      "name": "8 Out Of 10 Cats",
+      "id": "mjh-10-wildest",
+      "name": "Wildest",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
@@ -653,6 +653,15 @@
       "region": "au",
       "id": "mjh-10-grahamnorton",
       "name": "The Graham Norton Show",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "dai.google.com"
+    },
+    {
+      "region": "au",
+      "id": "mjh-10-eightoutof10cats",
+      "name": "8 Out Of 10 Cats",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
@@ -723,6 +732,15 @@
     },
     {
       "region": "au",
+      "id": "mjh-10-rookieblue",
+      "name": "rookie-blue",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "dai.google.com"
+    },
+    {
+      "region": "au",
       "id": "mjh-10-heartland",
       "name": "Heartland",
       "geo_note": false,
@@ -750,21 +768,11 @@
     },
     {
       "region": "au",
-      "id": "mjh-10-dallascheerleaders",
-      "name": "Dallas Cowboy Cheerleaders: Making The Team",
-      "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "dai.google.com"
-    },
-    {
-      "region": "au",
       "id": "mjh-10-nexttopmodel",
       "name": "Next Top Model",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "dai.google.com"
+      "status": "restricted_or_http_error",
+      "http": 410
     },
     {
       "region": "au",
@@ -779,6 +787,15 @@
       "region": "au",
       "id": "mjh-10-masterchef",
       "name": "MasterChef",
+      "geo_note": false,
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "dai.google.com"
+    },
+    {
+      "region": "au",
+      "id": "mjh-10-world-of-survivor",
+      "name": "World Of Survivor",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
@@ -825,9 +842,8 @@
       "id": "mjh-10-medical-emergency",
       "name": "Medical Emergency",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "dai.google.com"
+      "status": "restricted_or_http_error",
+      "http": 410
     },
     {
       "region": "au",
@@ -852,18 +868,16 @@
       "id": "mjh-10-crime-hunters",
       "name": "Crime Hunters",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "dai.google.com"
+      "status": "restricted_or_http_error",
+      "http": 410
     },
     {
       "region": "au",
       "id": "mjh-10-forty-eight-hours",
       "name": "48 Hours",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "dai.google.com"
+      "status": "restricted_or_http_error",
+      "http": 410
     },
     {
       "region": "au",
@@ -885,8 +899,8 @@
     },
     {
       "region": "au",
-      "id": "mjh-10-jamieoliver",
-      "name": "Jamie Oliver",
+      "id": "mjh-10-jamieoliverchristmas",
+      "name": "Jamie Oliver Christmas",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
@@ -896,15 +910,6 @@
       "region": "au",
       "id": "mjh-10-anthonybourdain",
       "name": "Anthony Bourdain: Parts Unknown",
-      "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "dai.google.com"
-    },
-    {
-      "region": "au",
-      "id": "mjh-10-wildest",
-      "name": "Wildest",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
@@ -941,15 +946,6 @@
       "region": "au",
       "id": "mjh-10-seasonalmovies",
       "name": "Thriller Movies",
-      "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "dai.google.com"
-    },
-    {
-      "region": "au",
-      "id": "mjh-10-moviesphere",
-      "name": "Moviesphere",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
@@ -1341,48 +1337,48 @@
       "id": "ShandongTVAgriculturalScienceChannel.cn",
       "name": "Shandong TV Agricultural Science Channel (406p) [Geo-blocked]",
       "geo_note": true,
-      "status": "restricted_or_http_error",
-      "http": 403
+      "status": "network_error",
+      "detail": "URLError"
     },
     {
       "region": "cn",
       "id": "ShandongTVChildrensChannel.cn",
       "name": "Shandong TV Children's Channel (406p) [Geo-blocked]",
       "geo_note": true,
-      "status": "restricted_or_http_error",
-      "http": 403
+      "status": "network_error",
+      "detail": "URLError"
     },
     {
       "region": "cn",
       "id": "ShandongTVLifeChannel.cn",
       "name": "Shandong TV Life Channel (1080p) [Geo-blocked]",
       "geo_note": true,
-      "status": "restricted_or_http_error",
-      "http": 403
+      "status": "network_error",
+      "detail": "URLError"
     },
     {
       "region": "cn",
       "id": "ShandongTVQiluChannel.cn",
       "name": "Shandong TV Qilu Channel (1080p) [Geo-blocked]",
       "geo_note": true,
-      "status": "restricted_or_http_error",
-      "http": 403
+      "status": "network_error",
+      "detail": "URLError"
     },
     {
       "region": "cn",
       "id": "ShandongTVSportsChannel.cn",
       "name": "Shandong TV Sports Channel (1080p) [Geo-blocked]",
       "geo_note": true,
-      "status": "restricted_or_http_error",
-      "http": 403
+      "status": "network_error",
+      "detail": "URLError"
     },
     {
       "region": "cn",
       "id": "ShandongTVVarietyChannel.cn",
       "name": "Shandong TV Variety Channel (406p) [Geo-blocked]",
       "geo_note": true,
-      "status": "restricted_or_http_error",
-      "http": 403
+      "status": "network_error",
+      "detail": "URLError"
     },
     {
       "region": "cn",
