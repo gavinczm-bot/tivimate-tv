@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-30T10:54:49.528197+00:00",
+  "checked_at_utc": "2026-12-30T22:46:22.644980+00:00",
   "sources": {
     "au": {
       "url": "https://i.mjh.nz/au/Melbourne/raw-tv.m3u8",
@@ -10,13 +10,13 @@
     "cn": {
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "http": 200,
-      "upstream_entries": 165,
+      "upstream_entries": 167,
       "selected": 49
     },
     "hk": {
       "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
       "http": 200,
-      "upstream_entries": 25,
+      "upstream_entries": 26,
       "selected": 9
     },
     "tw": {
@@ -35,7 +35,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0fcae40278845dc13.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-014e7df95ecea7413.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -55,7 +55,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-084a5f13f5c9bb221.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-08ce98f5bf1f69834.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -229,7 +229,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-029b0227c9c4586c2.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-01576907461f03bcb.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -249,7 +249,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-01bd010a928adf50a.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0b6e50a54aa7105f6.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -269,7 +269,7 @@
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-06baab93842aab739.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0c31ba5bc74650069.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -277,9 +277,8 @@
       "id": "mjh-travelaustralia-fast",
       "name": "Travel Australia",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-02ddf96a4d8685475.bln1.yospace.com"
+      "status": "restricted_or_http_error",
+      "http": 429
     },
     {
       "region": "au",
@@ -287,9 +286,8 @@
       "id": "mjh-aircrashinvestigations-fast",
       "name": "Air Crash Investigations",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-04e8d7f26df2c4974.bln1.yospace.com"
+      "status": "restricted_or_http_error",
+      "http": 429
     },
     {
       "region": "au",
@@ -297,9 +295,8 @@
       "id": "mjh-betterhomesandgardens-fast",
       "name": "Better Homes And Gardens",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-03bf1663d7d0e195b.bln1.yospace.com"
+      "status": "restricted_or_http_error",
+      "http": 429
     },
     {
       "region": "au",
@@ -307,9 +304,8 @@
       "id": "mjh-cas33-fast",
       "name": "The Yorkshire Vet",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-05805c3547c159c55.bln1.yospace.com"
+      "status": "restricted_or_http_error",
+      "http": 429
     },
     {
       "region": "au",
@@ -620,44 +616,53 @@
     {
       "region": "au",
       "group": "01b Australia - FAST",
+      "id": "mjh-10-jamieoliverchristmas",
+      "name": "Jamie Oliver Christmas",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "01b Australia - FAST",
+      "id": "mjh-10-mtv-the-shores",
+      "name": "MTV The Shores",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "01b Australia - FAST",
+      "id": "mjh-10-wildest",
+      "name": "Wildest",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "01b Australia - FAST",
+      "id": "mjh-10-spongebobsquarepants",
+      "name": "SpongeBob SquarePants",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "01b Australia - FAST",
+      "id": "mjh-10-deadlywomen",
+      "name": "Deadly Women",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-sitcomcentral",
       "name": "Sitcom Central",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
-      "group": "01b Australia - FAST",
-      "id": "mjh-10-haveyoubeenpayingattention",
-      "name": "Have You Been Paying Attention?",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
-      "group": "01b Australia - FAST",
-      "id": "mjh-10-projectrunway",
-      "name": "Project Runway",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
-      "group": "01b Australia - FAST",
-      "id": "mjh-10-mtvridiculousness",
-      "name": "MTV Ridiculousness",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
-      "group": "01b Australia - FAST",
-      "id": "mjh-10-aussiedramapopup",
-      "name": "Rush",
       "geo_note": false,
       "status": "restricted_or_http_error",
       "http": 429
@@ -676,6 +681,24 @@
       "group": "01b Australia - FAST",
       "id": "mjh-10-eightoutof10cats",
       "name": "8 Out Of 10 Cats",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "01b Australia - FAST",
+      "id": "mjh-10-mtvridiculousness",
+      "name": "MTV Ridiculousness",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "01b Australia - FAST",
+      "id": "mjh-10-haveyoubeenpayingattention",
+      "name": "Have You Been Paying Attention?",
       "geo_note": false,
       "status": "restricted_or_http_error",
       "http": 429
@@ -712,6 +735,15 @@
       "group": "01b Australia - FAST",
       "id": "mjh-10-becker",
       "name": "Becker",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "01b Australia - FAST",
+      "id": "mjh-10-aussiedramapopup",
+      "name": "Rush",
       "geo_note": false,
       "status": "restricted_or_http_error",
       "http": 429
@@ -773,6 +805,15 @@
     {
       "region": "au",
       "group": "01b Australia - FAST",
+      "id": "mjh-10-projectrunway",
+      "name": "Project Runway",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-masterchef",
       "name": "MasterChef",
       "geo_note": false,
@@ -784,15 +825,6 @@
       "group": "01b Australia - FAST",
       "id": "mjh-10-world-of-survivor",
       "name": "World Of Survivor",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
-      "group": "01b Australia - FAST",
-      "id": "mjh-10-mtv-the-shores",
-      "name": "MTV The Shores",
       "geo_note": false,
       "status": "restricted_or_http_error",
       "http": 429
@@ -829,15 +861,6 @@
       "group": "01b Australia - FAST",
       "id": "mjh-10-medical-emergency",
       "name": "Medical Emergency",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
-      "group": "01b Australia - FAST",
-      "id": "mjh-10-deadlywomen",
-      "name": "Deadly Women",
       "geo_note": false,
       "status": "restricted_or_http_error",
       "http": 429
@@ -890,15 +913,6 @@
     {
       "region": "au",
       "group": "01b Australia - FAST",
-      "id": "mjh-10-jamieoliverchristmas",
-      "name": "Jamie Oliver Christmas",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
-      "group": "01b Australia - FAST",
       "id": "mjh-10-jamieoliver",
       "name": "Jamie Oliver",
       "geo_note": false,
@@ -910,15 +924,6 @@
       "group": "01b Australia - FAST",
       "id": "mjh-10-anthonybourdain",
       "name": "Anthony Bourdain: Parts Unknown",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
-      "group": "01b Australia - FAST",
-      "id": "mjh-10-wildest",
-      "name": "Wildest",
       "geo_note": false,
       "status": "restricted_or_http_error",
       "http": 429
@@ -973,15 +978,6 @@
       "group": "01b Australia - FAST",
       "id": "mjh-10-nick-jr",
       "name": "Nick Jr Club",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
-      "group": "01b Australia - FAST",
-      "id": "mjh-10-spongebobsquarepants",
-      "name": "SpongeBob SquarePants",
       "geo_note": false,
       "status": "restricted_or_http_error",
       "http": 429
@@ -1514,9 +1510,8 @@
       "id": "YichangSanxiaGeneralChannel.cn",
       "name": "Yichang Sanxia General Channel",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "liveplay.ycrmt.cn"
+      "status": "network_error",
+      "detail": "URLError"
     },
     {
       "region": "cn",
@@ -1524,9 +1519,8 @@
       "id": "YichangSanxiaTravelLifeChannel.cn",
       "name": "Yichang Sanxia Travel & Life Channel",
       "geo_note": false,
-      "status": "manifest_ok",
-      "http": 200,
-      "final_host": "liveplay.ycrmt.cn"
+      "status": "network_error",
+      "detail": "URLError"
     },
     {
       "region": "cn",
@@ -1714,7 +1708,7 @@
       "name": "Racing.com",
       "geo_note": false,
       "status": "restricted_or_http_error",
-      "http": 429
+      "http": 403
     },
     {
       "region": "au",
@@ -1723,7 +1717,7 @@
       "name": "Racing WA",
       "geo_note": false,
       "status": "restricted_or_http_error",
-      "http": 429
+      "http": 403
     },
     {
       "region": "au",
@@ -1731,8 +1725,9 @@
       "id": "mjh-livgolfreplays-fast",
       "name": "LIV Golf Replays",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-0e9f393b26952274f.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -1740,8 +1735,9 @@
       "id": "mjh-7afl-fast",
       "name": "7AFL",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-08fd9f88b23523a2a.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -1749,8 +1745,9 @@
       "id": "mjh-cricketgold-fast",
       "name": "Cricket Gold",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-0e867fcb184b79de9.bln1.yospace.com"
     },
     {
       "region": "au",
@@ -1759,7 +1756,7 @@
       "name": "FIFA+",
       "geo_note": false,
       "status": "restricted_or_http_error",
-      "http": 429
+      "http": 403
     },
     {
       "region": "au",
@@ -1767,8 +1764,9 @@
       "id": "mjh-redbull-tv",
       "name": "Redbull TV",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "freqsyndlin.redbull.com"
     },
     {
       "region": "cn",
