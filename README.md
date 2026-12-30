@@ -54,3 +54,7 @@ python3 merge.py
 - 扩大中国大陆省市电视台自有域名与公开服务白名单，台湾增加具名公开服务候选；香港补充 Pet Club TV（澳洲 Samsung 免费网络频道版本，不保证中文）。
 - 免费服务本身的公开说明不等于授权任何第三方播放器或地区；保留上游地理限制，不使用解锁服务。通过检测仅指 HLS manifest，不代表播放成功。
 - 官方 FAST 说明：https://support.7plus.com.au/hc/en-au/articles/360060642091-What-is-7plus 、https://helpdesk.tenplay.com.au/support/solutions/articles/16000165013-live-tv-with-pluto-tv 、https://help.sbs.com.au/hc/en-au/articles/9155349929615-What-is-a-FAST-channel-and-how-can-I-access-it-on-my-device
+
+## 体育分组
+- `05 Sports - 体育` 独立整理澳洲免费体育频道及现有山东体育候选，原频道不重复添加；检查报告保留原始地区。
+- 新增 7AFL、Cricket Gold、LIV Golf Replays、Red Bull TV 候选，并将 Racing.com、Racing WA、FIFA+、山东体育移入本分组。内容可能包含集锦或重播，不保证赛事直播。仅限公开可访问清单，不绕过登录、付费或地域限制；第三方播放器授权不保证。

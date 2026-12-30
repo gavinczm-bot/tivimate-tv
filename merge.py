@@ -32,6 +32,10 @@ AU = {x: ("i.mjh.nz", "c.mjh.nz") for x in (
 AU_FAST = {x: ("i.mjh.nz", "c.mjh.nz") for x in (
     "mjh-bordersecurityaustralia-fast",
     "mjh-racing-fast",
+    "mjh-7afl-fast",
+    "mjh-cricketgold-fast",
+    "mjh-livgolfreplays-fast",
+    "mjh-redbull-tv",
     "mjh-ausbiz-fast",
     "mjh-hardcorepawn-fast",
     "mjh-racingwa-fast",
@@ -130,6 +134,12 @@ AU_FAST = {x: ("i.mjh.nz", "c.mjh.nz") for x in (
     "mjh-sbs-sb01",
 )}
 AU.update(AU_FAST)
+SPORTS_GROUP = "05 Sports - 体育"
+SPORTS_IDS = {
+    "mjh-racing-fast", "mjh-racingwa-fast", "mjh-7afl-fast",
+    "mjh-cricketgold-fast", "mjh-livgolfreplays-fast", "mjh-redbull-tv",
+    "mjh-sbs-sysdata_s_p_a_fifa_6", "ShandongTVSportsChannel.cn",
+}
 CN = {
     "CCTVPlus1.cn": ("cctvplus.com",), "CCTVPlus2.cn": ("cctvplus.com",),
     "GuangzhouTV.cn": ("gztv.com",), "GuizhouTV.cn": ("gzstv.com",),
@@ -239,7 +249,9 @@ def select(region, raw):
         seen.add(key)
         meta = re.sub(r'\s+group-title="[^"]*"', "", meta).rstrip()
         group = "01b Australia - FAST" if region == "au" and cid in AU_FAST else SOURCES[region][0]
-        yield {"region": region, "id": cid, "name": name, "url": url,
+        if cid in SPORTS_IDS:
+            group = SPORTS_GROUP
+        yield {"region": region, "group": group, "id": cid, "name": name, "url": url,
                "entry": f'{meta} group-title="{group}",{name}\n{url}',
                "geo_note": "Geo-blocked" in name}
 
@@ -296,6 +308,8 @@ def main():
         atomic_write(out / "check-report.json", json.dumps(report, ensure_ascii=False, indent=2)+"\n")
         print("Source failure; prior M3U preserved.", file=sys.stderr)
         return 1
+    # Keep sports together at the end regardless of source region.
+    channels.sort(key=lambda ch: ch["group"] == SPORTS_GROUP)
     if args.no_probe:
         checks = [{"status": "not_checked"} for _ in channels]
     else:

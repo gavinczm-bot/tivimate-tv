@@ -22,6 +22,18 @@ class TestMerge(unittest.TestCase):
         items = list(select('hk', s))
         self.assertEqual(len(items), 1)
         self.assertTrue(items[0]['geo_note'])
+    def test_sports_group(self):
+        for region, cid, url in [
+            ("au", "mjh-7afl-fast", "https://c.mjh.nz/7afl.m3u8"),
+            ("au", "mjh-redbull-tv", "https://i.mjh.nz/redbull.m3u8"),
+            ("cn", "ShandongTVSportsChannel.cn", "https://live.iqilu.com/sport.m3u8"),
+        ]:
+            with self.subTest(cid=cid):
+                entry = m3u([f'#EXTINF:-1 tvg-id="{cid}",Sports', url])
+                ch = list(select(region, entry))[0]
+                self.assertEqual(ch["group"], "05 Sports - 体育")
+                self.assertIn('group-title="05 Sports - 体育"', ch["entry"])
+                self.assertEqual(ch["region"], region)
     def test_invalid_playlist(self):
         with self.assertRaises(ValueError):
             list(parse('<html>error</html>'))
