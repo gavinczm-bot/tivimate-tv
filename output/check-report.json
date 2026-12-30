@@ -1,11 +1,11 @@
 {
-  "checked_at_utc": "2026-12-29T22:41:56.016751+00:00",
+  "checked_at_utc": "2026-12-30T10:54:49.528197+00:00",
   "sources": {
     "au": {
       "url": "https://i.mjh.nz/au/Melbourne/raw-tv.m3u8",
       "http": 200,
       "upstream_entries": 169,
-      "selected": 118
+      "selected": 122
     },
     "cn": {
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
@@ -29,15 +29,17 @@
   "channels": [
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-seven-mel",
       "name": "Seven",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0bd788a5856dada25.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-0fcae40278845dc13.bln1.yospace.com"
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-7two-mel",
       "name": "7two",
       "geo_note": false,
@@ -47,15 +49,17 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-7mate-mel",
       "name": "7mate",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0b24c9d7b44fd9a74.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-084a5f13f5c9bb221.bln1.yospace.com"
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-7flix-mel",
       "name": "7flix",
       "geo_note": false,
@@ -65,6 +69,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-abc-vic",
       "name": "ABC TV",
       "geo_note": false,
@@ -74,6 +79,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-10-vic",
       "name": "10",
       "geo_note": false,
@@ -83,6 +89,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-10bold-vic",
       "name": "10 Drama",
       "geo_note": false,
@@ -92,6 +99,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-10peach-vic",
       "name": "10 Comedy",
       "geo_note": false,
@@ -101,6 +109,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-10shake-vic",
       "name": "Nickelodeon",
       "geo_note": false,
@@ -109,6 +118,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-c31",
       "name": "Channel 31",
       "geo_note": false,
@@ -118,6 +128,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-7bravo-fast",
       "name": "7Bravo",
       "geo_note": false,
@@ -127,6 +138,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-sbs-sbst",
       "name": "SBS",
       "geo_note": false,
@@ -135,6 +147,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-sbs-2syd",
       "name": "SBS2",
       "geo_note": false,
@@ -143,6 +156,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-sbs-3syd",
       "name": "SBS Food",
       "geo_note": false,
@@ -151,6 +165,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-sbs-5nsw",
       "name": "NITV",
       "geo_note": false,
@@ -159,6 +174,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-sbs-4syd",
       "name": "SBS World Movies",
       "geo_note": false,
@@ -167,6 +183,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-abc-kids",
       "name": "ABC Kids",
       "geo_note": false,
@@ -176,6 +193,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-abc-tv-plus",
       "name": "ABC Family",
       "geo_note": false,
@@ -185,6 +203,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-abc-me",
       "name": "ABC Entertains",
       "geo_note": false,
@@ -194,6 +213,7 @@
     },
     {
       "region": "au",
+      "group": "01 Australia - Melbourne",
       "id": "mjh-abc-news",
       "name": "ABC NEWS",
       "geo_note": false,
@@ -203,95 +223,97 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-bordersecurityaustralia-fast",
       "name": "Border Security Australia",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
-      "final_host": "csm-e-cesevextprdausw2live-0c1e30608c3815047.bln1.yospace.com"
+      "final_host": "csm-e-cesevextprdausw2live-029b0227c9c4586c2.bln1.yospace.com"
     },
     {
       "region": "au",
-      "id": "mjh-racing-fast",
-      "name": "Racing.com",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-ausbiz-fast",
       "name": "ausbiz",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "amg00695-amg00695c1-amgplt0958.playout.now3.amagi.tv"
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-hardcorepawn-fast",
       "name": "Hardcore Pawn",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-01bd010a928adf50a.bln1.yospace.com"
     },
     {
       "region": "au",
-      "id": "mjh-racingwa-fast",
-      "name": "Racing WA",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-allsaints-fast",
       "name": "All Saints",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-065aef940f555b189.bln1.yospace.com"
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-mythbusters-fast",
       "name": "Mythbusters",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-06baab93842aab739.bln1.yospace.com"
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-travelaustralia-fast",
       "name": "Travel Australia",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-02ddf96a4d8685475.bln1.yospace.com"
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-aircrashinvestigations-fast",
       "name": "Air Crash Investigations",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-04e8d7f26df2c4974.bln1.yospace.com"
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-betterhomesandgardens-fast",
       "name": "Better Homes And Gardens",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-03bf1663d7d0e195b.bln1.yospace.com"
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-cas33-fast",
       "name": "The Yorkshire Vet",
       "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
+      "status": "manifest_ok",
+      "http": 200,
+      "final_host": "csm-e-cesevextprdausw2live-05805c3547c159c55.bln1.yospace.com"
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-csicrimesceneinvestigation-fast",
       "name": "CSI Crime Scene Investigation",
       "geo_note": false,
@@ -300,6 +322,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-mightymachines-fast",
       "name": "Mighty Machines",
       "geo_note": false,
@@ -308,6 +331,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-cas21-fast",
       "name": "Ghost Hunters",
       "geo_note": false,
@@ -316,6 +340,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-onthecase-fast",
       "name": "On The Case",
       "geo_note": false,
@@ -324,6 +349,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-cas24-fast",
       "name": "Bondi Vet",
       "geo_note": false,
@@ -332,6 +358,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-thechristmascollection-fast",
       "name": "The Christmas Collection",
       "geo_note": false,
@@ -340,6 +367,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-cas26-fast",
       "name": "Home and Away Classics",
       "geo_note": false,
@@ -348,6 +376,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-sonsanddaughters-fast",
       "name": "Sons and Daughters",
       "geo_note": false,
@@ -356,6 +385,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-waterrats-fast",
       "name": "Water Rats",
       "geo_note": false,
@@ -364,6 +394,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-cas32-fast",
       "name": "7NEWS Spotlight",
       "geo_note": false,
@@ -372,6 +403,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-wtn-fast",
       "name": "Wicked Tuna",
       "geo_note": false,
@@ -380,6 +412,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-winnersnlosers-fast",
       "name": "Winners & Losers",
       "geo_note": false,
@@ -388,6 +421,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-surveillancecentral-fast",
       "name": "Surveillance Central",
       "geo_note": false,
@@ -396,6 +430,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-outbacktruckers-fast",
       "name": "Outback Truckers",
       "geo_note": false,
@@ -404,6 +439,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-anglersparadise-fast",
       "name": "Anglers Paradise",
       "geo_note": false,
@@ -412,6 +448,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-truckinghell-fast",
       "name": "Trucking Hell",
       "geo_note": false,
@@ -420,6 +457,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-judgejudy-fast",
       "name": "Judge Judy",
       "geo_note": false,
@@ -428,6 +466,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-all-starcinema-fast",
       "name": "All-Star Cinema",
       "geo_note": false,
@@ -436,6 +475,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-bluelight-fast",
       "name": "Blue Light",
       "geo_note": false,
@@ -444,6 +484,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-medicalnrescue-fast",
       "name": "Medical And Rescue",
       "geo_note": false,
@@ -452,6 +493,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-blueheelers-fast",
       "name": "Blue Heelers",
       "geo_note": false,
@@ -460,6 +502,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-kitchennightmares-fast",
       "name": "Kitchen Nightmares",
       "geo_note": false,
@@ -468,6 +511,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-acountrypractice-fast",
       "name": "A Country Practice",
       "geo_note": false,
@@ -476,6 +520,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-truecrimefiles-fast",
       "name": "True Crime Files",
       "geo_note": false,
@@ -484,6 +529,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-art-fast",
       "name": "Antiques Road Trip",
       "geo_note": false,
@@ -492,6 +538,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-heki-fast",
       "name": "Hells Kitchen",
       "geo_note": false,
@@ -500,6 +547,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-belowdeckvault-fast",
       "name": "Below Deck Vault",
       "geo_note": false,
@@ -508,6 +556,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-etc-fast",
       "name": "Escape to the Country",
       "geo_note": false,
@@ -516,6 +565,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-therealhousewivesvault-fast",
       "name": "The Real Housewives VAULT",
       "geo_note": false,
@@ -524,6 +574,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-botchedvault-fast",
       "name": "Botched VAULT",
       "geo_note": false,
@@ -532,6 +583,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-ncis-fast",
       "name": "NCIS",
       "geo_note": false,
@@ -540,6 +592,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-cas39-fast",
       "name": "24 Hours in A&E",
       "geo_note": false,
@@ -548,6 +601,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-aussietreasurehunters-fast",
       "name": "Aussie Treasure Hunters",
       "geo_note": false,
@@ -556,6 +610,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-cas41-fast",
       "name": "Bondi Rescue",
       "geo_note": false,
@@ -564,6 +619,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-sitcomcentral",
       "name": "Sitcom Central",
       "geo_note": false,
@@ -572,6 +628,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-haveyoubeenpayingattention",
       "name": "Have You Been Paying Attention?",
       "geo_note": false,
@@ -580,6 +637,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-projectrunway",
       "name": "Project Runway",
       "geo_note": false,
@@ -588,6 +646,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-mtvridiculousness",
       "name": "MTV Ridiculousness",
       "geo_note": false,
@@ -596,6 +655,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-aussiedramapopup",
       "name": "Rush",
       "geo_note": false,
@@ -604,6 +664,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-grahamnorton",
       "name": "The Graham Norton Show",
       "geo_note": false,
@@ -612,6 +673,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-eightoutof10cats",
       "name": "8 Out Of 10 Cats",
       "geo_note": false,
@@ -620,6 +682,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-cheapseats",
       "name": "The Cheap Seats",
       "geo_note": false,
@@ -628,6 +691,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-thankgodyourehere",
       "name": "Thank God You're Here",
       "geo_note": false,
@@ -636,6 +700,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-adultanimation",
       "name": "Adult Animation",
       "geo_note": false,
@@ -644,6 +709,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-becker",
       "name": "Becker",
       "geo_note": false,
@@ -652,6 +718,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-rookieblue",
       "name": "rookie-blue",
       "geo_note": false,
@@ -660,6 +727,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-heartland",
       "name": "Heartland",
       "geo_note": false,
@@ -668,6 +736,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-prisoner-cell-block-h",
       "name": "Prisoner: Cell Block H",
       "geo_note": false,
@@ -676,6 +745,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-diagnosismurder",
       "name": "Diagnosis Murder",
       "geo_note": false,
@@ -684,6 +754,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-dallascheerleaders",
       "name": "Dallas Cowboy Cheerleaders: Making The Team",
       "geo_note": false,
@@ -692,6 +763,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-nexttopmodel",
       "name": "Next Top Model",
       "geo_note": false,
@@ -700,6 +772,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-masterchef",
       "name": "MasterChef",
       "geo_note": false,
@@ -708,6 +781,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-world-of-survivor",
       "name": "World Of Survivor",
       "geo_note": false,
@@ -716,6 +790,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-mtv-the-shores",
       "name": "MTV The Shores",
       "geo_note": false,
@@ -724,6 +799,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-embarrassing-bodies",
       "name": "Embarrassing Bodies",
       "geo_note": false,
@@ -732,6 +808,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-highwaythruhell",
       "name": "Highway Thru Hell",
       "geo_note": false,
@@ -740,6 +817,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-cops",
       "name": "COPS",
       "geo_note": false,
@@ -748,6 +826,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-medical-emergency",
       "name": "Medical Emergency",
       "geo_note": false,
@@ -756,6 +835,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-deadlywomen",
       "name": "Deadly Women",
       "geo_note": false,
@@ -764,6 +844,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-crime-time",
       "name": "Crime Time",
       "geo_note": false,
@@ -772,6 +853,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-crime-hunters",
       "name": "Crime Hunters",
       "geo_note": false,
@@ -780,6 +862,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-forty-eight-hours",
       "name": "48 Hours",
       "geo_note": false,
@@ -788,6 +871,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-true-stories",
       "name": "True Stories",
       "geo_note": false,
@@ -796,6 +880,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-haunt-tv",
       "name": "Haunt TV",
       "geo_note": false,
@@ -804,6 +889,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-jamieoliverchristmas",
       "name": "Jamie Oliver Christmas",
       "geo_note": false,
@@ -812,6 +898,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-jamieoliver",
       "name": "Jamie Oliver",
       "geo_note": false,
@@ -820,6 +907,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-anthonybourdain",
       "name": "Anthony Bourdain: Parts Unknown",
       "geo_note": false,
@@ -828,6 +916,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-wildest",
       "name": "Wildest",
       "geo_note": false,
@@ -836,6 +925,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-shockwave",
       "name": "Shockwave",
       "geo_note": false,
@@ -844,6 +934,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-historyandwarfare",
       "name": "History & Warfare",
       "geo_note": false,
@@ -852,6 +943,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-christmasmovies",
       "name": "Christmas Movies",
       "geo_note": false,
@@ -860,6 +952,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-seasonalmovies",
       "name": "Thriller Movies",
       "geo_note": false,
@@ -868,6 +961,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-moviesphere",
       "name": "Moviesphere",
       "geo_note": false,
@@ -876,6 +970,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-nick-jr",
       "name": "Nick Jr Club",
       "geo_note": false,
@@ -884,6 +979,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-spongebobsquarepants",
       "name": "SpongeBob SquarePants",
       "geo_note": false,
@@ -892,6 +988,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-nicktoons",
       "name": "NickToons",
       "geo_note": false,
@@ -900,6 +997,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-nicktoons-90s",
       "name": "NickToons 90s",
       "geo_note": false,
@@ -908,6 +1006,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-nickteen",
       "name": "NickTeen",
       "geo_note": false,
@@ -916,6 +1015,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-geckotv",
       "name": "Gecko TV",
       "geo_note": false,
@@ -924,6 +1024,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-10-youtv",
       "name": "YouTV",
       "geo_note": false,
@@ -932,6 +1033,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-sbs-sb04",
       "name": "Koori Knockout",
       "geo_note": false,
@@ -940,6 +1042,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-sbs-france24",
       "name": "France 24",
       "geo_note": false,
@@ -948,6 +1051,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-sbs-euronews",
       "name": "euronews",
       "geo_note": false,
@@ -956,6 +1060,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-sbs-sb02",
       "name": "Insight",
       "geo_note": false,
@@ -964,6 +1069,7 @@
     },
     {
       "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-sbs-sb03",
       "name": "Dateline",
       "geo_note": false,
@@ -972,14 +1078,7 @@
     },
     {
       "region": "au",
-      "id": "mjh-sbs-sysdata_s_p_a_fifa_6",
-      "name": "FIFA+",
-      "geo_note": false,
-      "status": "restricted_or_http_error",
-      "http": 429
-    },
-    {
-      "region": "au",
+      "group": "01b Australia - FAST",
       "id": "mjh-sbs-sb01",
       "name": "The Cook Up",
       "geo_note": false,
@@ -988,6 +1087,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "BaichengTV.cn",
       "name": "Baicheng TV [Geo-blocked]",
       "geo_note": true,
@@ -997,6 +1097,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "CCTVPlus1.cn",
       "name": "CCTV+ 1 (600p) [Not 24/7]",
       "geo_note": false,
@@ -1006,6 +1107,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "CCTVPlus2.cn",
       "name": "CCTV+ 2 (600p) [Not 24/7]",
       "geo_note": false,
@@ -1015,6 +1117,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ChifengComprehensiveNewsChanel.cn",
       "name": "Chifeng Comprehensive News Chanel",
       "geo_note": false,
@@ -1024,6 +1127,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ChinaWeatherChannel.cn",
       "name": "China Weather Channel (576p) [Not 24/7]",
       "geo_note": false,
@@ -1032,6 +1136,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ChuxiongNewsChannel.cn",
       "name": "Chuxiong News Channel [Not 24/7]",
       "geo_note": false,
@@ -1041,6 +1146,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ChuzhouNewsChannel.cn",
       "name": "Chuzhou News Channel (1080p)",
       "geo_note": false,
@@ -1049,6 +1155,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ChuzhouPublicChannel.cn",
       "name": "Chuzhou Public Channel (400p)",
       "geo_note": false,
@@ -1057,6 +1164,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ChuzhouScienceEducationChannel.cn",
       "name": "Chuzhou Science & Education Channel (400p)",
       "geo_note": false,
@@ -1065,6 +1173,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "GuangdongSatelliteTV.cn",
       "name": "Guangdong Satellite TV [Not 24/7]",
       "geo_note": false,
@@ -1073,6 +1182,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "GuangzhouTV.cn",
       "name": "Guangzhou TV",
       "geo_note": false,
@@ -1082,6 +1192,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "GuizhouTV.cn",
       "name": "Guizhou TV (2160p)",
       "geo_note": false,
@@ -1091,6 +1202,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "HarbinComprehensiveNewsChannel.cn",
       "name": "Harbin Comprehensive News Channel",
       "geo_note": false,
@@ -1100,6 +1212,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "HarbinMovieChannel.cn",
       "name": "Harbin Movie Channel",
       "geo_note": false,
@@ -1109,6 +1222,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "HebiNewsChannel.cn",
       "name": "Hebi News Channel (480p) [Not 24/7]",
       "geo_note": false,
@@ -1118,6 +1232,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "JiangxiChildrensChannel.cn",
       "name": "Jiangxi Children's Channel",
       "geo_note": false,
@@ -1126,6 +1241,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "JiangxiCityChannel.cn",
       "name": "Jiangxi City Channel",
       "geo_note": false,
@@ -1134,6 +1250,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "JiangxiEconomyLifeChannel.cn",
       "name": "Jiangxi Economy & Life Channel",
       "geo_note": false,
@@ -1142,6 +1259,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "JiangxiMovieChannel.cn",
       "name": "Jiangxi Movie Channel",
       "geo_note": false,
@@ -1150,6 +1268,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "JiangxiPublicAgricultureChannel.cn",
       "name": "Jiangxi Public & Agriculture Channel",
       "geo_note": false,
@@ -1158,6 +1277,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "JilinCityChannel.cn",
       "name": "Jilin City Channel",
       "geo_note": false,
@@ -1166,6 +1286,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "JilinLifestyleChannel.cn",
       "name": "Jilin Lifestyle Channel",
       "geo_note": false,
@@ -1174,6 +1295,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "JilinMovieChannel.cn",
       "name": "Jilin Movie Channel",
       "geo_note": false,
@@ -1182,6 +1304,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "JilinRuralChannel.cn",
       "name": "Jilin Rural Channel",
       "geo_note": false,
@@ -1190,6 +1313,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "JingmenComprehensiveNewsChannel.cn",
       "name": "Jingmen Comprehensive News Channel",
       "geo_note": false,
@@ -1198,6 +1322,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "LanzhouComprehensiveNewsChannel.cn",
       "name": "Lanzhou Comprehensive News Channel",
       "geo_note": false,
@@ -1207,6 +1332,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "LanzhouCultureTourismChannel.cn",
       "name": "Lanzhou Culture & Tourism Channel",
       "geo_note": false,
@@ -1216,6 +1342,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "NanchangNewsGeneralistChannel.cn",
       "name": "Nanchang News & Generalist Channel",
       "geo_note": false,
@@ -1224,6 +1351,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "PingxiangTVNewsChannel.cn",
       "name": "Pingxiang TV News Channel (576p) [Not 24/7]",
       "geo_note": false,
@@ -1232,6 +1360,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "QTV2.cn",
       "name": "QTV-2",
       "geo_note": false,
@@ -1241,6 +1370,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "QTV5.cn",
       "name": "QTV-5",
       "geo_note": false,
@@ -1250,6 +1380,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ShandongTVAgriculturalScienceChannel.cn",
       "name": "Shandong TV Agricultural Science Channel (406p) [Geo-blocked]",
       "geo_note": true,
@@ -1258,6 +1389,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ShandongTVChildrensChannel.cn",
       "name": "Shandong TV Children's Channel (406p) [Geo-blocked]",
       "geo_note": true,
@@ -1266,6 +1398,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ShandongTVLifeChannel.cn",
       "name": "Shandong TV Life Channel (1080p) [Geo-blocked]",
       "geo_note": true,
@@ -1274,6 +1407,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ShandongTVQiluChannel.cn",
       "name": "Shandong TV Qilu Channel (1080p) [Geo-blocked]",
       "geo_note": true,
@@ -1282,14 +1416,7 @@
     },
     {
       "region": "cn",
-      "id": "ShandongTVSportsChannel.cn",
-      "name": "Shandong TV Sports Channel (1080p) [Geo-blocked]",
-      "geo_note": true,
-      "status": "network_error",
-      "detail": "URLError"
-    },
-    {
-      "region": "cn",
+      "group": "02 中国大陆",
       "id": "ShandongTVVarietyChannel.cn",
       "name": "Shandong TV Variety Channel (406p) [Geo-blocked]",
       "geo_note": true,
@@ -1298,6 +1425,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ShenzhenSatelliteTV.cn",
       "name": "Shenzhen Satellite TV (2160p)",
       "geo_note": false,
@@ -1306,6 +1434,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "SichuanTVWomenandChildrenChannel.cn",
       "name": "Sichuan TV Women and Children Channel (720p) [Not 24/7]",
       "geo_note": false,
@@ -1314,6 +1443,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "SipingTV.cn",
       "name": "Siping TV",
       "geo_note": false,
@@ -1323,6 +1453,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "TonghuaTV.cn",
       "name": "Tonghua TV (1080p)",
       "geo_note": false,
@@ -1331,6 +1462,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "XianBusinessInformationChannel.cn",
       "name": "Xi'an Business Information Channel (180p) [Not 24/7]",
       "geo_note": false,
@@ -1339,6 +1471,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "XianSilkRoadChannel.cn",
       "name": "Xi'an Silk Road Channel (404p) [Not 24/7]",
       "geo_note": false,
@@ -1347,6 +1480,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "XizangTVChinese.cn",
       "name": "Xizang TV Chinese",
       "geo_note": false,
@@ -1356,6 +1490,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "XizangTVTibetan.cn",
       "name": "Xizang TV Tibetan",
       "geo_note": false,
@@ -1365,6 +1500,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "YanbianCineseComprehensiveChannel.cn",
       "name": "Yanbian Cinese Comprehensive Channel [Not 24/7]",
       "geo_note": false,
@@ -1374,6 +1510,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "YichangSanxiaGeneralChannel.cn",
       "name": "Yichang Sanxia General Channel",
       "geo_note": false,
@@ -1383,6 +1520,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "YichangSanxiaTravelLifeChannel.cn",
       "name": "Yichang Sanxia Travel & Life Channel",
       "geo_note": false,
@@ -1392,6 +1530,7 @@
     },
     {
       "region": "cn",
+      "group": "02 中国大陆",
       "id": "ZhejiangInternationalChannel.cn",
       "name": "Zhejiang International Channel",
       "geo_note": false,
@@ -1401,6 +1540,7 @@
     },
     {
       "region": "hk",
+      "group": "03 香港",
       "id": "HongKongInternationalBusinessChannel.hk",
       "name": "Hong Kong International Business Channel (1080p) [Geo-blocked]",
       "geo_note": true,
@@ -1409,6 +1549,7 @@
     },
     {
       "region": "hk",
+      "group": "03 香港",
       "id": "HOYInfotainment.hk",
       "name": "HOY Infotainment (1080p) [Geo-blocked]",
       "geo_note": true,
@@ -1417,6 +1558,7 @@
     },
     {
       "region": "hk",
+      "group": "03 香港",
       "id": "HOYTV.hk",
       "name": "HOY TV (1080p) [Geo-blocked]",
       "geo_note": true,
@@ -1425,6 +1567,7 @@
     },
     {
       "region": "hk",
+      "group": "03 香港",
       "id": "PetClubTV.hk",
       "name": "Pet Club TV (1080p)",
       "geo_note": false,
@@ -1434,6 +1577,7 @@
     },
     {
       "region": "hk",
+      "group": "03 香港",
       "id": "RTHKTV31.hk",
       "name": "RTHK TV 31 (1080p) [Geo-blocked]",
       "geo_note": true,
@@ -1443,6 +1587,7 @@
     },
     {
       "region": "hk",
+      "group": "03 香港",
       "id": "RTHKTV32.hk",
       "name": "RTHK TV 32 (1080p) [Geo-blocked]",
       "geo_note": true,
@@ -1451,6 +1596,7 @@
     },
     {
       "region": "hk",
+      "group": "03 香港",
       "id": "RTHKTV33.hk",
       "name": "RTHK TV 33 (1080p) [Geo-blocked]",
       "geo_note": true,
@@ -1459,6 +1605,7 @@
     },
     {
       "region": "hk",
+      "group": "03 香港",
       "id": "RTHKTV34.hk",
       "name": "RTHK TV 34 (1080p) [Geo-blocked]",
       "geo_note": true,
@@ -1467,6 +1614,7 @@
     },
     {
       "region": "hk",
+      "group": "03 香港",
       "id": "RTHKTV35.hk",
       "name": "RTHK TV 35 (1080p) [Geo-blocked]",
       "geo_note": true,
@@ -1475,6 +1623,7 @@
     },
     {
       "region": "tw",
+      "group": "04 台湾",
       "id": "CGNTVChinese.tw",
       "name": "CGNTV Chinese (1080p)",
       "geo_note": false,
@@ -1484,6 +1633,7 @@
     },
     {
       "region": "tw",
+      "group": "04 台湾",
       "id": "DaAi1.tw",
       "name": "DaAi 1 (720p)",
       "geo_note": false,
@@ -1492,6 +1642,7 @@
     },
     {
       "region": "tw",
+      "group": "04 台湾",
       "id": "DaAi2.tw",
       "name": "DaAi 2 (720p)",
       "geo_note": false,
@@ -1500,6 +1651,7 @@
     },
     {
       "region": "tw",
+      "group": "04 台湾",
       "id": "DaliTV.tw",
       "name": "Dali TV (720p)",
       "geo_note": false,
@@ -1509,6 +1661,7 @@
     },
     {
       "region": "tw",
+      "group": "04 台湾",
       "id": "Good2.tw",
       "name": "Good 2 (720p)",
       "geo_note": false,
@@ -1518,6 +1671,7 @@
     },
     {
       "region": "tw",
+      "group": "04 台湾",
       "id": "GoodTV.tw",
       "name": "Good TV (Taiwan) (720p) [Not 24/7]",
       "geo_note": false,
@@ -1527,6 +1681,7 @@
     },
     {
       "region": "tw",
+      "group": "04 台湾",
       "id": "HakkaTV.tw",
       "name": "Hakka TV [Not 24/7]",
       "geo_note": false,
@@ -1535,6 +1690,7 @@
     },
     {
       "region": "tw",
+      "group": "04 台湾",
       "id": "IndigenousTV.tw",
       "name": "Indigenous TV (720p)",
       "geo_note": false,
@@ -1543,12 +1699,85 @@
     },
     {
       "region": "tw",
+      "group": "04 台湾",
       "id": "WXTV.tw",
       "name": "WXTV (480p)",
       "geo_note": false,
       "status": "manifest_ok",
       "http": 200,
       "final_host": "mobile.ccdntech.com"
+    },
+    {
+      "region": "au",
+      "group": "05 Sports - 体育",
+      "id": "mjh-racing-fast",
+      "name": "Racing.com",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "05 Sports - 体育",
+      "id": "mjh-racingwa-fast",
+      "name": "Racing WA",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "05 Sports - 体育",
+      "id": "mjh-livgolfreplays-fast",
+      "name": "LIV Golf Replays",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "05 Sports - 体育",
+      "id": "mjh-7afl-fast",
+      "name": "7AFL",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "05 Sports - 体育",
+      "id": "mjh-cricketgold-fast",
+      "name": "Cricket Gold",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "05 Sports - 体育",
+      "id": "mjh-sbs-sysdata_s_p_a_fifa_6",
+      "name": "FIFA+",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "au",
+      "group": "05 Sports - 体育",
+      "id": "mjh-redbull-tv",
+      "name": "Redbull TV",
+      "geo_note": false,
+      "status": "restricted_or_http_error",
+      "http": 429
+    },
+    {
+      "region": "cn",
+      "group": "05 Sports - 体育",
+      "id": "ShandongTVSportsChannel.cn",
+      "name": "Shandong TV Sports Channel (1080p) [Geo-blocked]",
+      "geo_note": true,
+      "status": "network_error",
+      "detail": "URLError"
     }
   ]
 }
